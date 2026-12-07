@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Clean Dashboard + Glass Fixture (Expected PASS)</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #172434;
+      --muted: #5a6a7e;
+      --line: #dce2ea;
+      --accent: #2f5e8e;
+      --on-accent: #ffffff;
+      --glass-fill: rgb(248 250 253 / .86);
+      --indicator-top: rgba(255, 255, 255, 0.8);
+      --indicator-bottom: rgba(255, 255, 255, 0.35);
+      --indicator-highlight: rgba(255, 255, 255, 0.7);
+    }
+    body {
+      margin: 0;
+      font-family: "MiSans", "PingFang SC", "Microsoft YaHei", sans-serif;
+      letter-spacing: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 16px;
+    }
+    .metric-value {
+      font-size: 28px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--on-accent);
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid transparent;
+      transition: background-color 140ms ease;
+    }
+    .btn-subtle {
+      background: var(--panel);
+      color: var(--text);
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid var(--line);
+    }
+    .glass-toolbar {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: var(--text);
+    }
+    @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      .glass-toolbar[data-level="1"],
+      .glass-toolbar[data-level="2"] {
+        background: var(--glass-fill);
+        -webkit-backdrop-filter: blur(14px) saturate(1.2);
+        backdrop-filter: blur(14px) saturate(1.2);
+      }
+    }
+    .glass-toolbar[data-lens-supported="true"] {
+      backdrop-filter: url(#lens) blur(14px) saturate(1.2);
+    }
+    .tab-indicator {
+      background: linear-gradient(180deg, var(--indicator-top), var(--indicator-bottom));
+      box-shadow: inset 0 1px 0 var(--indicator-highlight);
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .glass-toolbar[data-level="1"],
+      .glass-toolbar[data-level="2"],
+      .glass-toolbar[data-lens-supported="true"] {
+        background: var(--panel);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="glass-toolbar" data-level="1">
+    <span class="tab-indicator" aria-hidden="true"></span>
+    <button type="button" class="btn-primary">导出报表</button>
+    <button type="button" class="btn-subtle">筛选条件</button>
+  </header>
+  <main class="kpi-grid">
+    <article class="metric">
+      <h2>本周活跃设备</h2>
+      <div class="metric-value">1,284</div>
+    </article>
+    <article class="metric">
+      <h2>传输成功率</h2>
+      <div class="metric-value">99.4%</div>
+    </article>
+    <article class="metric">
+      <h2>平均延迟</h2>
+      <div class="metric-value">18 ms</div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "studied_on": "2026-11-15",
+  "timezone": "Asia/Shanghai",
+  "page": "https://petpace.com/petpace-app/",
+  "kind": "Official published app images; not captures of a running app during this study",
+  "usage": "Visual study references; original rights retained; not production assets",
+  "files": [
+    {
+      "file": "app-dashboard.jpg",
+      "source_url": "https://petpace.com/wp-content/uploads/2026/10/app-dashboard.jpg",
+      "bytes": 51661,
+      "sha256": "ebea677c5fcdece0a132a5dba0625317e242a55c13286dab6660e2efa24fb8f4"
+    },
+    {
+      "file": "app-ai-insights-analyzing.jpg",
+      "source_url": "https://petpace.com/wp-content/uploads/2026/10/app-ai-insights-analyzing.jpg",
+      "bytes": 55533,
+      "sha256": "ad6937777da105cbb7d7a521ee6500c6979e38a2a58fb5d4063b38c419fa9b12"
+    },
+    {
+      "file": "app-ai-insights-summary.jpg",
+      "source_url": "https://petpace.com/wp-content/uploads/2026/10/app-ai-insights-summary.jpg",
+      "bytes": 69245,
+      "sha256": "f02fd33aae7cb31b611fef5f5f877d6aa0e34e234a9236f6dd1837d1b7a85d78"
+    },
+    {
+      "file": "app-trends-all-indicators.jpg",
+      "source_url": "https://petpace.com/wp-content/uploads/2026/10/app-trends-all-indicators.jpg",
+      "bytes": 45911,
+      "sha256": "743c46158a99dfd9b5706863fe4cc0800a4b437b011bb00f41604feb4b5715d0"
+    },
+    {
+      "file": "app-page-pulse-chart-scaled.jpg",
+      "source_url": "https://petpace.com/wp-content/uploads/2026/10/app-page-pulse-chart-scaled.jpg",
+      "bytes": 162831,
+      "sha256": "71fe4b0a77773f297c85636271a9f589fa8ad279c7714bfdcaf69229f0b5effe"
+    },
+    {
+      "file": "app-trends-day-week-month.jpg",
+      "source_url": "https://petpace.com/wp-content/uploads/2026/10/app-trends-day-week-month.jpg",
+      "bytes": 38630,
+      "sha256": "a73f421f317f45a0b562b3bb341a97f9a28d49e47e351e058c181e3b2ab7a2be"
+    },
+    {
+      "file": "app-trends-routine.jpg",
+      "source_url": "https://petpace.com/wp-content/uploads/2026/10/app-trends-routine.jpg",
+      "bytes": 52195,
+      "sha256": "63a38ea548c13cf34b7c89aaf45a320b715522a743194d09c156dfc2bd97ed5d"
+    }
+  ]
+}

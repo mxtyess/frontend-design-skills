@@ -1,0 +1,1283 @@
+{
+  "evaluatedAt": "2026-12-07T13:19:20.227Z",
+  "mode": "predictions",
+  "minAccuracy": 0.9,
+  "ok": true,
+  "modelsUsed": [
+    "Gemini Flash (Blind Subagent)"
+  ],
+  "currentDescriptions": {
+    "awesome-design-md": "Apply ONE external brand style from the bundled Awesome Design MD library (`design-md/<style>/DESIGN.md`) ONLY when the user names a brand/product style (e.g. \"Linear\", \"Stripe\", \"Apple\", \"Raycast\", \"PetPace-style\"), asks for a big-tech reference style, or asks to browse `STYLE_INDEX.md` / \"Awesome Design MD\". Exclude generic UI design/redesign, liquid-glass/dark-mode, project-local `DESIGN.md`, or \"不要套大厂风格\" — those belong to `frontend-design-craft`.",
+    "frontend-design-craft": "建立前端设计与改版的美学方向与工程验收闭环：中文排版、构图、数据展示、组件选型、深色/3D 叠加、 液态玻璃、现有项目改版、视觉与去 AI 套话复核，以及编码代理交接提示词。也处理遵循项目本地 `DESIGN.md` 或未指定外部大厂品牌的所有 UI 美化任务（已有项目规范优先）。Use for UI design, redesign, beautify, Chinese typography, dashboards, dark/3D overlay, liquid glass, visual review, or coding-agent handoff."
+  },
+  "current": {
+    "total": 54,
+    "correct": 53,
+    "accuracy": 0.981,
+    "unintendedDualTriggers": 0,
+    "unintendedDualTriggerRate": 0,
+    "perClass": {
+      "awesome-design-md": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frontend-design-craft": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.957,
+        "f1": 0.978
+      },
+      "none": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.857,
+        "recall": 1,
+        "f1": 0.923
+      }
+    },
+    "byStratum": {
+      "named_brand": {
+        "total": 14,
+        "correct": 14,
+        "accuracy": 1
+      },
+      "library_or_big_tech": {
+        "total": 8,
+        "correct": 8,
+        "accuracy": 1
+      },
+      "generic_craft": {
+        "total": 16,
+        "correct": 15,
+        "accuracy": 0.938
+      },
+      "boundary_adversarial": {
+        "total": 10,
+        "correct": 10,
+        "accuracy": 1
+      },
+      "out_of_domain": {
+        "total": 6,
+        "correct": 6,
+        "accuracy": 1
+      }
+    },
+    "confusionMatrix": {
+      "awesome-design-md": {
+        "awesome-design-md": 25,
+        "frontend-design-craft": 0,
+        "none": 0
+      },
+      "frontend-design-craft": {
+        "awesome-design-md": 0,
+        "frontend-design-craft": 22,
+        "none": 1
+      },
+      "none": {
+        "awesome-design-md": 0,
+        "frontend-design-craft": 0,
+        "none": 6
+      }
+    },
+    "errors": [
+      {
+        "id": "R25",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": false,
+        "unintendedDual": false
+      }
+    ],
+    "details": [
+      {
+        "id": "R01",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R02",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R03",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R04",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R05",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R06",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R07",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R08",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R09",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R10",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R11",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R12",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R13",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R14",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R15",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R16",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R17",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R18",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R19",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R20",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R21",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R22",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R23",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R24",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R25",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": false,
+        "unintendedDual": false
+      },
+      {
+        "id": "R26",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R27",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R28",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R29",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R30",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R31",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R32",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R33",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R34",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R35",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R36",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R37",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R38",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R39",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R40",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R41",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R42",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R43",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R44",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R45",
+        "stratum": "boundary_adversarial",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": "frontend-design-craft",
+        "dualTrigger": true,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R46",
+        "stratum": "boundary_adversarial",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": "frontend-design-craft",
+        "dualTrigger": true,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R47",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R48",
+        "stratum": "boundary_adversarial",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R49",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R50",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R51",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R52",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R53",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R54",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      }
+    ]
+  },
+  "v2Baseline": {
+    "total": 54,
+    "correct": 53,
+    "accuracy": 0.981,
+    "unintendedDualTriggers": 5,
+    "unintendedDualTriggerRate": 0.093,
+    "perClass": {
+      "awesome-design-md": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frontend-design-craft": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.957,
+        "f1": 0.978
+      },
+      "none": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.857,
+        "recall": 1,
+        "f1": 0.923
+      }
+    },
+    "byStratum": {
+      "named_brand": {
+        "total": 14,
+        "correct": 14,
+        "accuracy": 1
+      },
+      "library_or_big_tech": {
+        "total": 8,
+        "correct": 8,
+        "accuracy": 1
+      },
+      "generic_craft": {
+        "total": 16,
+        "correct": 15,
+        "accuracy": 0.938
+      },
+      "boundary_adversarial": {
+        "total": 10,
+        "correct": 10,
+        "accuracy": 1
+      },
+      "out_of_domain": {
+        "total": 6,
+        "correct": 6,
+        "accuracy": 1
+      }
+    },
+    "confusionMatrix": {
+      "awesome-design-md": {
+        "awesome-design-md": 25,
+        "frontend-design-craft": 0,
+        "none": 0
+      },
+      "frontend-design-craft": {
+        "awesome-design-md": 0,
+        "frontend-design-craft": 22,
+        "none": 1
+      },
+      "none": {
+        "awesome-design-md": 0,
+        "frontend-design-craft": 0,
+        "none": 6
+      }
+    },
+    "errors": [
+      {
+        "id": "R25",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": false,
+        "unintendedDual": false
+      }
+    ],
+    "details": [
+      {
+        "id": "R01",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": "frontend-design-craft",
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R02",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R03",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R04",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R05",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R06",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R07",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R08",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R09",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R10",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R11",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R12",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R13",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R14",
+        "stratum": "named_brand",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R15",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R16",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R17",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R18",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R19",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R20",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R21",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R22",
+        "stratum": "library_or_big_tech",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R23",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": true,
+        "correct": true,
+        "unintendedDual": true
+      },
+      {
+        "id": "R24",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": true,
+        "correct": true,
+        "unintendedDual": true
+      },
+      {
+        "id": "R25",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": false,
+        "unintendedDual": false
+      },
+      {
+        "id": "R26",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R27",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R28",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R29",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R30",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R31",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R32",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R33",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R34",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R35",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R36",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R37",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R38",
+        "stratum": "generic_craft",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R39",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": true,
+        "correct": true,
+        "unintendedDual": true
+      },
+      {
+        "id": "R40",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R41",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R42",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": true,
+        "correct": true,
+        "unintendedDual": true
+      },
+      {
+        "id": "R43",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R44",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R45",
+        "stratum": "boundary_adversarial",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": "frontend-design-craft",
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R46",
+        "stratum": "boundary_adversarial",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": "frontend-design-craft",
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R47",
+        "stratum": "boundary_adversarial",
+        "expected": "frontend-design-craft",
+        "predicted": "frontend-design-craft",
+        "secondary": null,
+        "dualTrigger": true,
+        "correct": true,
+        "unintendedDual": true
+      },
+      {
+        "id": "R48",
+        "stratum": "boundary_adversarial",
+        "expected": "awesome-design-md",
+        "predicted": "awesome-design-md",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R49",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R50",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R51",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R52",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R53",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      },
+      {
+        "id": "R54",
+        "stratum": "out_of_domain",
+        "expected": "none",
+        "predicted": "none",
+        "secondary": null,
+        "dualTrigger": false,
+        "correct": true,
+        "unintendedDual": false
+      }
+    ]
+  },
+  "pairedDelta": {
+    "accuracyDelta": 0,
+    "dualTriggerDelta": -5,
+    "improvedIds": [],
+    "regressedIds": [],
+    "currentOnlyCorrect": 0,
+    "v2OnlyCorrect": 0
+  }
+}

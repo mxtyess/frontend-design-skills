@@ -1,0 +1,260 @@
+[
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "0",
+    "background": "white",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "0",
+    "background": "black",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "0",
+    "background": "stripes",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "0",
+    "background": "text",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "0",
+    "background": "color",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "1",
+    "background": "white",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "1",
+    "background": "black",
+    "minimum": 10.774
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "1",
+    "background": "stripes",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "1",
+    "background": "text",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "1",
+    "background": "color",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "2",
+    "background": "white",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "2",
+    "background": "black",
+    "minimum": 10.774
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "2",
+    "background": "stripes",
+    "minimum": 10.774
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "2",
+    "background": "text",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "2",
+    "background": "color",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "0",
+    "background": "text",
+    "tone": "dark",
+    "minimum": 8.332
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "1",
+    "background": "text",
+    "tone": "dark",
+    "minimum": 7.66
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "level": "2",
+    "background": "text",
+    "tone": "dark",
+    "minimum": 7.66
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "0",
+    "background": "white",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "0",
+    "background": "black",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "0",
+    "background": "stripes",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "0",
+    "background": "text",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "0",
+    "background": "color",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "1",
+    "background": "white",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "1",
+    "background": "black",
+    "minimum": 10.774
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "1",
+    "background": "stripes",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "1",
+    "background": "text",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "1",
+    "background": "color",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "2",
+    "background": "white",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "2",
+    "background": "black",
+    "minimum": 10.774
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "2",
+    "background": "stripes",
+    "minimum": 10.774
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "2",
+    "background": "text",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "2",
+    "background": "color",
+    "minimum": 11.56
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "0",
+    "background": "text",
+    "tone": "dark",
+    "minimum": 8.332
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "1",
+    "background": "text",
+    "tone": "dark",
+    "minimum": 7.66
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "level": "2",
+    "background": "text",
+    "tone": "dark",
+    "minimum": 7.66
+  }
+]

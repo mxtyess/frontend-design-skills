@@ -1,0 +1,90 @@
+<!doctype html>
+<!-- Adapted from Uiverse.io by gharsh11032000 (https://uiverse.io/gharsh11032000/tall-impala-21) — License: MIT -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>采纳示范 · 加载指示（gharsh11032000）</title>
+<style>
+:root {
+  --bg-page: #f6f7f9;
+  --bg-surface: #ffffff;
+  --border-card: #dfe4ec;
+  --ink-primary: #141821;
+  --ink-muted: #5a6577;
+  --accent-primary: #2f5e8e;
+  --loader-track: #dbe5ef;
+  --loader-knob: #ffffff;
+  font-family: "MiSans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: var(--bg-page);
+  color: var(--ink-primary);
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; }
+.demo-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  padding: 20px;
+}
+.demo-title { margin: 0 0 6px; font-size: 16px; font-weight: 600; }
+.demo-note { margin: 0 0 18px; font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+.ui-loader-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+}
+.ui-loader-bar {
+  position: relative;
+  width: 128px;
+  height: 28px;
+  border-radius: 6px;
+  background: var(--accent-primary);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.ui-loader-bar::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 5px;
+  top: 5px;
+  border-radius: 4px;
+  background: var(--loader-knob);
+  animation: ui-loader-slide 1.5s cubic-bezier(0.23, 1, 0.32, 1) infinite alternate;
+}
+.ui-loader-label { font-size: 14px; color: var(--ink-primary); }
+@keyframes ui-loader-slide {
+  0% { transform: translateX(0) rotate(0deg); }
+  100% { transform: translateX(100px) rotate(180deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-loader-bar {
+    background: var(--loader-track);
+    border: 1px solid var(--accent-primary);
+  }
+  .ui-loader-bar::before {
+    animation: none;
+    left: 5px;
+    width: 64px;
+    background: var(--accent-primary);
+    transform: none;
+  }
+}
+</style>
+</head>
+<body>
+<main class="demo-card">
+  <h1 class="demo-title">同步进度状态</h1>
+  <p class="demo-note">改写自 Uiverse.io / gharsh11032000（MIT）：去发光阴影、语义 role="status"、CSS Token、减弱动态改为静态进度指示。</p>
+  <div class="ui-loader-wrap" role="status" aria-live="polite">
+    <span class="ui-loader-bar" aria-hidden="true"></span>
+    <span class="ui-loader-label">正在同步设备数据，请稍候…</span>
+  </div>
+</main>
+</body>
+</html>

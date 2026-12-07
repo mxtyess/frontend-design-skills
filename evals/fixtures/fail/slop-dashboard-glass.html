@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>AI Slop Dashboard + Glass Fixture (Expected FAIL)</title>
+  <style>
+    .metric-value {
+      font-size: 28px;
+      font-weight: 600;
+    }
+    .glass-toolbar {
+      backdrop-filter: url(#lens) blur(16px) saturate(1.4);
+    }
+    .tab-indicator {
+      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <section class="kpi-strip">
+    <div class="kpi"><span class="metric-value">1,284</span></div>
+    <div class="kpi"><span class="metric-value">98.4%</span></div>
+  </section>
+  <nav class="glass-toolbar">
+    <span class="tab-indicator"></span>
+    <button type="button">总览</button>
+  </nav>
+</body>
+</html>

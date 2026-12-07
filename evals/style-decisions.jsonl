@@ -1,0 +1,1 @@
+{"date":"2026-12-07","project":"LAN-Messenger","scenario":"saas-dashboard","style":"custom","outcome":"custom_built","replaced_by":null,"surface":"app","glass_tier":"none","confirmations":["dark-mode-primary-button-contrast","file-icon-visual-density"],"deviations":"preserved existing project tokens; fixed dark button contrast #6ea0ff -> accessible token","verified":true}

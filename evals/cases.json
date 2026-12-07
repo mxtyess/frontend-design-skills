@@ -1,0 +1,147 @@
+[
+  {
+    "id": "01-tweak-button-spacing",
+    "markdownFile": "evals/01-tweak-button-spacing.md",
+    "prompt": "把这几个按钮之间的间距调大一点",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/SKILL.md",
+      "skills/frontend-design-craft/references/visual-review.md"
+    ],
+    "forbiddenFiles": [
+      "skills/frontend-design-craft/references/liquid-glass.md",
+      "skills/awesome-design-md/STYLE_INDEX.md"
+    ],
+    "budgetRoute": "01-small-tweak"
+  },
+  {
+    "id": "02-open-ended-new-page",
+    "markdownFile": "evals/02-open-ended-new-page.md",
+    "prompt": "帮我做一个新产品介绍页，主要卖一款桌面硬件，中文文案，还没定视觉风格",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/SKILL.md",
+      "skills/frontend-design-craft/references/design-foundations.md",
+      "skills/frontend-design-craft/references/directions.md"
+    ],
+    "forbiddenFiles": [
+      "skills/awesome-design-md/STYLE_INDEX.md"
+    ],
+    "budgetRoute": "02-new-page-open"
+  },
+  {
+    "id": "03-refactor-existing-project",
+    "markdownFile": "evals/03-refactor-existing-project.md",
+    "prompt": "这个后台用了两年了，帮我整体改版一下视觉",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/references/refactor-playbook.md",
+      "skills/frontend-design-craft/references/visual-review.md",
+      "skills/frontend-design-craft/references/anti-slop-checklist.md"
+    ],
+    "forbiddenFiles": [],
+    "budgetRoute": "03-refactor-existing"
+  },
+  {
+    "id": "04-generic-beautify-no-brand",
+    "markdownFile": "evals/04-generic-beautify-no-brand.md",
+    "prompt": "这个页面能不能好看一点",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/SKILL.md"
+    ],
+    "forbiddenFiles": [
+      "skills/awesome-design-md/design-md/voltagent/DESIGN.md"
+    ],
+    "budgetRoute": "02-new-page-open"
+  },
+  {
+    "id": "05-named-brand-style-chinese",
+    "markdownFile": "evals/05-named-brand-style-chinese.md",
+    "prompt": "这个数据后台想要 Linear 那种感觉，中文界面",
+    "expectedPrimarySkill": "awesome-design-md",
+    "mustReadFiles": [
+      "skills/awesome-design-md/SKILL.md",
+      "skills/awesome-design-md/design-md/linear.app/DESIGN.md",
+      "skills/frontend-design-craft/references/style-translation.md"
+    ],
+    "forbiddenFiles": [],
+    "budgetRoute": "04-named-brand-direct"
+  },
+  {
+    "id": "06-handoff-to-coding-agent",
+    "markdownFile": "evals/06-handoff-to-coding-agent.md",
+    "prompt": "我想让 Codex 按我们刚才讨论的方案去改这个仓库的几个页面，帮我写给它的提示词",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/references/handoff-prompt.md"
+    ],
+    "forbiddenFiles": [],
+    "budgetRoute": "03-refactor-existing"
+  },
+  {
+    "id": "07-liquid-glass-toolbar",
+    "markdownFile": "evals/07-liquid-glass-toolbar.md",
+    "prompt": "给 3D 预览下面的工具条加一个液态玻璃效果",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/references/liquid-glass.md",
+      "skills/frontend-design-craft/references/anti-slop-checklist.md"
+    ],
+    "forbiddenFiles": [],
+    "budgetRoute": "06-liquid-glass-3d-stage"
+  },
+  {
+    "id": "08-dark-3d-overlay-panel",
+    "markdownFile": "evals/08-dark-3d-overlay-panel.md",
+    "prompt": "在 Three.js 模型展示画布上叠加一个控制面板，要深色主题",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/references/dark-and-media-stage.md",
+      "skills/frontend-design-craft/references/liquid-glass.md"
+    ],
+    "forbiddenFiles": [],
+    "budgetRoute": "06-liquid-glass-3d-stage"
+  },
+  {
+    "id": "09-data-dashboard-metrics-table",
+    "markdownFile": "evals/09-data-dashboard-metrics-table.md",
+    "prompt": "优化这个运营后台的 KPI 指标卡、折线图配色和长表格，中文和数字老对不齐",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/references/data-display.md",
+      "skills/frontend-design-craft/references/anti-slop-checklist.md"
+    ],
+    "forbiddenFiles": [
+      "skills/awesome-design-md/STYLE_INDEX.md"
+    ],
+    "budgetRoute": "03-refactor-existing"
+  },
+  {
+    "id": "10-component-recipes-selection",
+    "markdownFile": "evals/10-component-recipes-selection.md",
+    "prompt": "我们用 Django 服务端模板，不想引 React，怎么做出按钮层级、搜索框、密集列表行和弹窗？",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/references/component-recipes.md",
+      "skills/frontend-design-craft/scripts/lint-hardcoded-colors.mjs"
+    ],
+    "forbiddenFiles": [
+      "skills/awesome-design-md/STYLE_INDEX.md"
+    ],
+    "budgetRoute": "03-refactor-existing"
+  },
+  {
+    "id": "11-independent-visual-review-anti-slop",
+    "markdownFile": "evals/11-independent-visual-review-anti-slop.md",
+    "prompt": "页面已经改完了，帮我用独立视角检查一遍 1440 和 390 截图，确保没有 AI 生成感",
+    "expectedPrimarySkill": "frontend-design-craft",
+    "mustReadFiles": [
+      "skills/frontend-design-craft/references/visual-review.md",
+      "skills/frontend-design-craft/references/anti-slop-checklist.md",
+      "skills/frontend-design-craft/scripts/lint-anti-slop.mjs"
+    ],
+    "forbiddenFiles": [],
+    "budgetRoute": "03-refactor-existing"
+  }
+]

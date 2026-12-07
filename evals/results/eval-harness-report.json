@@ -1,0 +1,71 @@
+{
+  "executedAt": "2026-12-07T13:31:15.480Z",
+  "ok": true,
+  "passed": 6,
+  "total": 6,
+  "checks": [
+    {
+      "name": "eval-cases-manifest",
+      "ok": true,
+      "detail": {
+        "caseCount": 11,
+        "issues": []
+      }
+    },
+    {
+      "name": "anti-slop-fail-fixtures",
+      "ok": true,
+      "detail": {
+        "exitCode": 1,
+        "triggeredRules": [
+          "SLOP-001",
+          "SLOP-002",
+          "SLOP-003",
+          "SLOP-004",
+          "SLOP-005",
+          "SLOP-006",
+          "SLOP-007",
+          "SLOP-008",
+          "SLOP-009",
+          "SLOP-010"
+        ],
+        "missingRules": []
+      }
+    },
+    {
+      "name": "anti-slop-pass-fixtures-and-examples",
+      "ok": true,
+      "detail": {
+        "passAntiSlopExit": 0,
+        "passColorsExit": 0,
+        "passGlassCssExit": 0,
+        "examplesAntiSlopExit": 0,
+        "examplesColorsExit": 0
+      }
+    },
+    {
+      "name": "liquid-glass-gate",
+      "ok": true,
+      "detail": {
+        "selfTestExit": 0,
+        "failCssExit": 1
+      }
+    },
+    {
+      "name": "style-decision-logger",
+      "ok": true,
+      "detail": {
+        "selfTestExit": 0
+      }
+    },
+    {
+      "name": "routing-heuristic-benchmark",
+      "ok": true,
+      "detail": {
+        "accuracy": 1,
+        "v2Accuracy": 0.704,
+        "unintendedDualTriggers": 0
+      }
+    }
+  ]
+}

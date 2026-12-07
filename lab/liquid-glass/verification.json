@@ -1,0 +1,2145 @@
+{
+  "testedAt": "2026-11-16T06:51:10.396Z",
+  "runs": [
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "0",
+      "background": "white",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-0-white.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "0",
+      "background": "black",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-0-black.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "0",
+      "background": "stripes",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-0-stripes.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "0",
+      "background": "text",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-0-text.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "0",
+      "background": "color",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-0-color.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "1",
+      "background": "white",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-1-white.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "1",
+      "background": "black",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-1-black.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "1",
+      "background": "stripes",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-1-stripes.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "1",
+      "background": "text",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-1-text.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "1",
+      "background": "color",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-1-color.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "2",
+      "background": "white",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-2-white.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "2",
+      "background": "black",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-2-black.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "2",
+      "background": "stripes",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-2-stripes.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "2",
+      "background": "text",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-2-text.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 1440,
+      "level": "2",
+      "background": "color",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-1440-2-color.png"
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "pref": "motion",
+      "state": {
+        "motion": true,
+        "contrast": false,
+        "forced": false,
+        "filter": "blur(16px) saturate(1.2)",
+        "animation": false
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "pref": "contrast",
+      "state": {
+        "motion": false,
+        "contrast": true,
+        "forced": false,
+        "filter": "none",
+        "animation": true
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "pref": "forced",
+      "state": {
+        "motion": false,
+        "contrast": false,
+        "forced": true,
+        "filter": "none",
+        "animation": true
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "pref": "transparency",
+      "state": {
+        "matches": true,
+        "filter": "none"
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "level": "0",
+      "background": "text",
+      "tone": "dark",
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        }
+      ],
+      "measurementFile": "chromium-1440-0-dark.png"
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "level": "1",
+      "background": "text",
+      "tone": "dark",
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        }
+      ],
+      "measurementFile": "chromium-1440-1-dark.png"
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "level": "2",
+      "background": "text",
+      "tone": "dark",
+      "measurements": [
+        {
+          "rect": {
+            "x": 1062,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 1154,
+            "y": 266.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 572,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 678.65625,
+            "y": 693.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 785.328125,
+            "y": 693.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        }
+      ],
+      "measurementFile": "chromium-1440-2-dark.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "0",
+      "background": "white",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-0-white.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "0",
+      "background": "black",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-0-black.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "0",
+      "background": "stripes",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-0-stripes.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "0",
+      "background": "text",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-0-text.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "0",
+      "background": "color",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-0-color.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "1",
+      "background": "white",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-1-white.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "1",
+      "background": "black",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-1-black.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "1",
+      "background": "stripes",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-1-stripes.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "1",
+      "background": "text",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-1-text.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "1",
+      "background": "color",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-1-color.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "2",
+      "background": "white",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-2-white.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "2",
+      "background": "black",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-2-black.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "2",
+      "background": "stripes",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-2-stripes.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "2",
+      "background": "text",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-2-text.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "157.0.8103.78",
+      "width": 390,
+      "level": "2",
+      "background": "color",
+      "errors": [],
+      "overflow": false,
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(23, 36, 52)"
+        }
+      ],
+      "measurementFile": "chromium-390-2-color.png"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "pref": "motion",
+      "state": {
+        "motion": true,
+        "contrast": false,
+        "forced": false,
+        "filter": "blur(16px) saturate(1.2)",
+        "animation": false
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "pref": "contrast",
+      "state": {
+        "motion": false,
+        "contrast": true,
+        "forced": false,
+        "filter": "none",
+        "animation": true
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "pref": "forced",
+      "state": {
+        "motion": false,
+        "contrast": false,
+        "forced": true,
+        "filter": "none",
+        "animation": true
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "pref": "transparency",
+      "state": {
+        "matches": true,
+        "filter": "none"
+      }
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "level": "0",
+      "background": "text",
+      "tone": "dark",
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        }
+      ],
+      "measurementFile": "chromium-390-0-dark.png"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "level": "1",
+      "background": "text",
+      "tone": "dark",
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        }
+      ],
+      "measurementFile": "chromium-390-1-dark.png"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "level": "2",
+      "background": "text",
+      "tone": "dark",
+      "measurements": [
+        {
+          "rect": {
+            "x": 192,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 284,
+            "y": 272.1875,
+            "width": 68,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 47,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 153.65625,
+            "y": 659.1875,
+            "width": 82.671875,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        },
+        {
+          "rect": {
+            "x": 260.328125,
+            "y": 659.1875,
+            "width": 82.65625,
+            "height": 26
+          },
+          "color": "rgb(246, 248, 252)"
+        }
+      ],
+      "measurementFile": "chromium-390-2-dark.png"
+    }
+  ],
+  "unavailable": [
+    {
+      "engine": "firefox",
+      "error": "browserType.launch: Executable doesn't exist at C:\\Users\\15205\\AppData\\Local\\ms-playwright\\firefox-1572\\firefox\\firefox.exe"
+    },
+    {
+      "engine": "webkit",
+      "error": "browserType.launch: Executable doesn't exist at C:\\Users\\15205\\AppData\\Local\\ms-playwright\\webkit-2388\\Playwright.exe"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "measuredAt": "2026-12-07T13:31:14.714Z",
+  "ok": true,
+  "violations": [],
+  "fileStats": {
+    "frontend-design-craft/SKILL.md": {
+      "bytes": 8202,
+      "chars": 3998,
+      "lines": 82,
+      "cjkChars": 2090,
+      "asciiChars": 1896,
+      "otherChars": 12,
+      "tokensModern": 2054,
+      "tokensConservative": 3230
+    },
+    "frontend-design-craft/references/anti-slop-checklist.md": {
+      "bytes": 6645,
+      "chars": 3027,
+      "lines": 63,
+      "cjkChars": 1806,
+      "asciiChars": 1218,
+      "otherChars": 3,
+      "tokensModern": 1662,
+      "tokensConservative": 2672
+    },
+    "frontend-design-craft/references/component-recipes.md": {
+      "bytes": 5372,
+      "chars": 3748,
+      "lines": 98,
+      "cjkChars": 809,
+      "asciiChars": 2936,
+      "otherChars": 3,
+      "tokensModern": 1344,
+      "tokensConservative": 1828
+    },
+    "frontend-design-craft/references/component-sourcing.md": {
+      "bytes": 5437,
+      "chars": 3305,
+      "lines": 65,
+      "cjkChars": 1063,
+      "asciiChars": 2239,
+      "otherChars": 3,
+      "tokensModern": 1360,
+      "tokensConservative": 1975
+    },
+    "frontend-design-craft/references/dark-and-media-stage.md": {
+      "bytes": 2811,
+      "chars": 1165,
+      "lines": 32,
+      "cjkChars": 821,
+      "asciiChars": 342,
+      "otherChars": 2,
+      "tokensModern": 704,
+      "tokensConservative": 1160
+    },
+    "frontend-design-craft/references/data-display.md": {
+      "bytes": 3055,
+      "chars": 1395,
+      "lines": 46,
+      "cjkChars": 827,
+      "asciiChars": 565,
+      "otherChars": 3,
+      "tokensModern": 765,
+      "tokensConservative": 1228
+    },
+    "frontend-design-craft/references/design-foundations.md": {
+      "bytes": 6150,
+      "chars": 2698,
+      "lines": 69,
+      "cjkChars": 1687,
+      "asciiChars": 972,
+      "otherChars": 39,
+      "tokensModern": 1548,
+      "tokensConservative": 2494
+    },
+    "frontend-design-craft/references/directions.md": {
+      "bytes": 2930,
+      "chars": 1240,
+      "lines": 32,
+      "cjkChars": 844,
+      "asciiChars": 395,
+      "otherChars": 1,
+      "tokensModern": 733,
+      "tokensConservative": 1203
+    },
+    "frontend-design-craft/references/examples/adopted/README.md": {
+      "bytes": 2430,
+      "chars": 1810,
+      "lines": 28,
+      "cjkChars": 310,
+      "asciiChars": 1500,
+      "otherChars": 0,
+      "tokensModern": 608,
+      "tokensConservative": 798
+    },
+    "frontend-design-craft/references/handoff-prompt.md": {
+      "bytes": 5524,
+      "chars": 2606,
+      "lines": 101,
+      "cjkChars": 1456,
+      "asciiChars": 1147,
+      "otherChars": 3,
+      "tokensModern": 1382,
+      "tokensConservative": 2199
+    },
+    "frontend-design-craft/references/interaction-craft.md": {
+      "bytes": 6386,
+      "chars": 2863,
+      "lines": 63,
+      "cjkChars": 1755,
+      "asciiChars": 1100,
+      "otherChars": 8,
+      "tokensModern": 1600,
+      "tokensConservative": 2581
+    },
+    "frontend-design-craft/references/liquid-glass.md": {
+      "bytes": 16017,
+      "chars": 8499,
+      "lines": 191,
+      "cjkChars": 3740,
+      "asciiChars": 4739,
+      "otherChars": 20,
+      "tokensModern": 4010,
+      "tokensConservative": 6133
+    },
+    "frontend-design-craft/references/refactor-playbook.md": {
+      "bytes": 5878,
+      "chars": 2850,
+      "lines": 85,
+      "cjkChars": 1510,
+      "asciiChars": 1336,
+      "otherChars": 4,
+      "tokensModern": 1471,
+      "tokensConservative": 2320
+    },
+    "frontend-design-craft/references/style-translation.md": {
+      "bytes": 5280,
+      "chars": 2408,
+      "lines": 70,
+      "cjkChars": 1431,
+      "asciiChars": 972,
+      "otherChars": 5,
+      "tokensModern": 1322,
+      "tokensConservative": 2122
+    },
+    "frontend-design-craft/references/visual-review.md": {
+      "bytes": 7962,
+      "chars": 3670,
+      "lines": 92,
+      "cjkChars": 2135,
+      "asciiChars": 1521,
+      "otherChars": 14,
+      "tokensModern": 1996,
+      "tokensConservative": 3192
+    },
+    "awesome-design-md/README.md": {
+      "bytes": 4802,
+      "chars": 2546,
+      "lines": 79,
+      "cjkChars": 1128,
+      "asciiChars": 1418,
+      "otherChars": 0,
+      "tokensModern": 1201,
+      "tokensConservative": 1840
+    },
+    "awesome-design-md/SKILL.md": {
+      "bytes": 6926,
+      "chars": 6892,
+      "lines": 102,
+      "cjkChars": 9,
+      "asciiChars": 6875,
+      "otherChars": 8,
+      "tokensModern": 1734,
+      "tokensConservative": 1831
+    },
+    "awesome-design-md/STYLE_INDEX.md": {
+      "bytes": 24372,
+      "chars": 11552,
+      "lines": 119,
+      "cjkChars": 6407,
+      "asciiChars": 5142,
+      "otherChars": 3,
+      "tokensModern": 6094,
+      "tokensConservative": 9686
+    },
+    "awesome-design-md/references/style-selection.md": {
+      "bytes": 3828,
+      "chars": 3792,
+      "lines": 44,
+      "cjkChars": 12,
+      "asciiChars": 3774,
+      "otherChars": 6,
+      "tokensModern": 959,
+      "tokensConservative": 1016
+    }
+  },
+  "designMdDistribution": {
+    "count": 72,
+    "min": {
+      "style": "kraken",
+      "bytes": 5129,
+      "tokensModern": 1284,
+      "tokensConservative": 1357
+    },
+    "median": {
+      "style": "webflow",
+      "bytes": 28389,
+      "tokensModern": 7127,
+      "tokensConservative": 7518
+    },
+    "p90": {
+      "style": "starbucks",
+      "bytes": 38290,
+      "tokensModern": 9612,
+      "tokensConservative": 10137
+    },
+    "max": {
+      "style": "mintlify",
+      "bytes": 44217,
+      "tokensModern": 11087,
+      "tokensConservative": 11687
+    }
+  },
+  "routes": [
+    {
+      "id": "discovery-idle",
+      "files": [
+        "awesome-design-md/SKILL.md#frontmatter",
+        "frontend-design-craft/SKILL.md#frontmatter"
+      ],
+      "ceilingConservative": 450,
+      "bytes": 1065,
+      "chars": 819,
+      "lines": 5,
+      "cjkChars": 122,
+      "asciiChars": 696,
+      "otherChars": 1,
+      "tokensModern": 267,
+      "tokensConservative": 343,
+      "withinBudget": true
+    },
+    {
+      "id": "01-small-tweak",
+      "files": [
+        "frontend-design-craft/SKILL.md",
+        "frontend-design-craft/references/visual-review.md"
+      ],
+      "bytes": 16164,
+      "chars": 7668,
+      "tokensModern": 4050,
+      "tokensConservative": 6422,
+      "ceilingConservative": 7500,
+      "withinBudget": true
+    },
+    {
+      "id": "02-new-page-open",
+      "files": [
+        "frontend-design-craft/SKILL.md",
+        "frontend-design-craft/references/design-foundations.md",
+        "frontend-design-craft/references/directions.md",
+        "frontend-design-craft/references/visual-review.md",
+        "frontend-design-craft/references/anti-slop-checklist.md"
+      ],
+      "bytes": 31889,
+      "chars": 14633,
+      "tokensModern": 7993,
+      "tokensConservative": 12791,
+      "ceilingConservative": 14000,
+      "withinBudget": true
+    },
+    {
+      "id": "03-refactor-existing",
+      "files": [
+        "frontend-design-craft/SKILL.md",
+        "frontend-design-craft/references/refactor-playbook.md",
+        "frontend-design-craft/references/data-display.md",
+        "frontend-design-craft/references/component-recipes.md",
+        "frontend-design-craft/references/visual-review.md",
+        "frontend-design-craft/references/anti-slop-checklist.md"
+      ],
+      "bytes": 37114,
+      "chars": 18688,
+      "tokensModern": 9292,
+      "tokensConservative": 14470,
+      "ceilingConservative": 18000,
+      "withinBudget": true
+    },
+    {
+      "id": "04-named-brand-direct",
+      "files": [
+        "awesome-design-md/SKILL.md",
+        "awesome-design-md/design-md/webflow/DESIGN.md",
+        "frontend-design-craft/SKILL.md",
+        "frontend-design-craft/references/style-translation.md",
+        "frontend-design-craft/references/visual-review.md",
+        "frontend-design-craft/references/anti-slop-checklist.md"
+      ],
+      "bytes": 63404,
+      "chars": 48151,
+      "tokensModern": 15895,
+      "tokensConservative": 20565,
+      "ceilingConservative": 26000,
+      "withinBudget": true
+    },
+    {
+      "id": "05-unpicked-brand-refactor-worst-case",
+      "files": [
+        "awesome-design-md/SKILL.md",
+        "awesome-design-md/STYLE_INDEX.md",
+        "awesome-design-md/references/style-selection.md",
+        "awesome-design-md/design-md/starbucks/DESIGN.md",
+        "frontend-design-craft/SKILL.md",
+        "frontend-design-craft/references/style-translation.md",
+        "frontend-design-craft/references/refactor-playbook.md",
+        "frontend-design-craft/references/data-display.md",
+        "frontend-design-craft/references/visual-review.md",
+        "frontend-design-craft/references/anti-slop-checklist.md"
+      ],
+      "bytes": 110438,
+      "chars": 77571,
+      "tokensModern": 27669,
+      "tokensConservative": 37434,
+      "ceilingConservative": 38000,
+      "withinBudget": true
+    },
+    {
+      "id": "06-liquid-glass-3d-stage",
+      "files": [
+        "frontend-design-craft/SKILL.md",
+        "frontend-design-craft/references/liquid-glass.md",
+        "frontend-design-craft/references/dark-and-media-stage.md",
+        "frontend-design-craft/references/visual-review.md",
+        "frontend-design-craft/references/anti-slop-checklist.md"
+      ],
+      "bytes": 41637,
+      "chars": 20359,
+      "tokensModern": 10426,
+      "tokensConservative": 16387,
+      "ceilingConservative": 16500,
+      "withinBudget": true
+    }
+  ]
+}

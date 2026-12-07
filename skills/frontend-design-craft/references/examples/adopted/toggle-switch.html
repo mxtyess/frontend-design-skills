@@ -1,0 +1,128 @@
+<!doctype html>
+<!-- Adapted from Uiverse.io by Voxybuns (https://uiverse.io/Voxybuns/horrible-shrimp-47) — License: MIT -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>采纳示范 · 开关（Voxybuns）</title>
+<style>
+:root {
+  --bg-page: #f6f7f9;
+  --bg-surface: #ffffff;
+  --border-card: #dfe4ec;
+  --ink-primary: #141821;
+  --ink-muted: #5a6577;
+  --switch-track: #d9dee7;
+  --switch-track-active: #2f5e8e;
+  --switch-thumb: #ffffff;
+  --switch-outline: #1e293b;
+  --focus-ring: #2563eb;
+  font-family: "MiSans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: var(--bg-page);
+  color: var(--ink-primary);
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; }
+.demo-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  padding: 20px;
+}
+.demo-title { margin: 0 0 6px; font-size: 16px; font-weight: 600; }
+.demo-note { margin: 0 0 18px; font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+.ui-switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.ui-switch-text { font-size: 14px; font-weight: 500; }
+.ui-switch-control {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 44px;
+}
+.ui-switch-input {
+  position: absolute;
+  opacity: 0;
+  width: 48px;
+  height: 44px;
+  margin: 0;
+  cursor: pointer;
+}
+.ui-switch-track {
+  position: relative;
+  display: block;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  border: 2px solid var(--switch-outline);
+  background: var(--switch-track);
+  transition: background-color 180ms ease;
+}
+.ui-switch-track::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--switch-outline);
+  background: var(--switch-thumb);
+  transition: transform 180ms cubic-bezier(.2, .8, .2, 1);
+}
+.ui-switch-input:checked + .ui-switch-track {
+  background: var(--switch-track-active);
+}
+.ui-switch-input:checked + .ui-switch-track::before {
+  transform: translateX(20px);
+}
+.ui-switch-input:focus-visible + .ui-switch-track {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+.ui-switch-status {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-switch-track,
+  .ui-switch-track::before {
+    transition: none;
+  }
+}
+</style>
+</head>
+<body>
+<main class="demo-card">
+  <h1 class="demo-title">夜间勿扰提醒</h1>
+  <p class="demo-note">改写自 Uiverse.io / Voxybuns（MIT）：44px 点击热区、CSS Token、3px 焦点环、减弱动态兼容。</p>
+  <label class="ui-switch-row" for="notify-toggle">
+    <span class="ui-switch-text">仅在异常阈值触发时推送通知</span>
+    <span class="ui-switch-control">
+      <input id="notify-toggle" class="ui-switch-input" type="checkbox" role="switch" aria-checked="false">
+      <span class="ui-switch-track" aria-hidden="true"></span>
+    </span>
+  </label>
+  <p class="ui-switch-status" id="switch-state" aria-live="polite">当前状态：已关闭</p>
+</main>
+<script>
+const input = document.getElementById('notify-toggle');
+const stateText = document.getElementById('switch-state');
+input.addEventListener('change', () => {
+  input.setAttribute('aria-checked', String(input.checked));
+  stateText.textContent = input.checked ? '当前状态：已开启' : '当前状态：已关闭';
+});
+</script>
+</body>
+</html>

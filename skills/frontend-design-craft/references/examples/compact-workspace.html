@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧凑工作台 · 结构练习</title>
+<style>
+:root {
+  --bg-page: #f4f6f8;
+  --bg-study: #e8eef4;
+  --bg-sidebar: #edf1f5;
+  --bg-nav-active: #dbe5ef;
+  --bg-surface: #ffffff;
+  --bg-row-hover: #f5f8fb;
+  --bg-row-active: #edf4fb;
+  --bg-badge: #f1f5f9;
+  --ink-primary: #202d3b;
+  --ink-study: #425a73;
+  --ink-nav: #596a7c;
+  --ink-nav-active: #213f60;
+  --ink-muted: #66778a;
+  --ink-subtle: #6b7c8e;
+  --ink-meta: #708093;
+  --ink-detail: #5b6b7b;
+  --ink-status: #446789;
+  --ink-on-accent: #ffffff;
+  --accent-primary: #2f5e8e;
+  --focus-ring: #457aaf;
+  --border-sidebar: #dce2e8;
+  --border-card: #dfe5eb;
+  --border-divider: #e5e9ee;
+  --border-row: #edf0f3;
+  --dot-idle: #a3b1bf;
+  --backdrop-scrim: #17243450;
+  font-family: "MiSans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg-page);
+  color: var(--ink-primary);
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.study {
+  font-size: 12px;
+  background: var(--bg-study);
+  color: var(--ink-study);
+  padding: 10px 24px;
+  text-align: center;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  min-height: calc(100vh - 38px);
+}
+aside {
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border-sidebar);
+  padding: 30px 20px;
+}
+.brand { font-size: 20px; font-weight: 700; margin: 0 0 36px; }
+nav { display: grid; gap: 6px; }
+button { font: inherit; cursor: pointer; }
+nav button {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  color: var(--ink-nav);
+  padding: 11px 12px;
+  border-radius: 6px;
+}
+nav button[aria-current] {
+  background: var(--bg-nav-active);
+  color: var(--ink-nav-active);
+  font-weight: 600;
+}
+.main { min-width: 0; padding: 32px 36px; }
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+.eyebrow { font-size: 13px; color: var(--ink-muted); margin: 0 0 10px; }
+h1 { font-size: 28px; margin: 0 0 10px; font-weight: 600; }
+header p { margin: 0; color: var(--ink-muted); font-size: 14px; line-height: 1.7; }
+.new {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-primary);
+  color: var(--ink-on-accent);
+  border: 0;
+  border-radius: 6px;
+  padding: 11px 16px;
+  white-space: nowrap;
+}
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 24px;
+}
+.list, .detail {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.listhead {
+  padding: 20px;
+  border-bottom: 1px solid var(--border-divider);
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.count { color: var(--ink-subtle); }
+.row {
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  padding: 20px;
+  border: 0;
+  border-bottom: 1px solid var(--border-row);
+  background: var(--bg-surface);
+  color: inherit;
+}
+.row:last-child { border-bottom: 0; }
+.row:hover { background: var(--bg-row-hover); }
+.row[aria-pressed=true] {
+  background: var(--bg-row-active);
+  box-shadow: inset 3px 0 var(--accent-primary);
+}
+.dot {
+  margin-top: 5px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--dot-idle);
+  border-radius: 50%;
+}
+.row[aria-pressed=true] .dot {
+  border-color: var(--accent-primary);
+  background: var(--accent-primary);
+}
+.title { font-size: 15px; line-height: 1.5; display: block; margin-bottom: 8px; }
+.meta { font-size: 12px; color: var(--ink-meta); }
+.status {
+  font-size: 12px;
+  color: var(--ink-status);
+  background: var(--bg-badge);
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.detail { padding: 24px; align-self: start; }
+.label { font-size: 12px; color: var(--ink-subtle); margin: 0 0 14px; }
+.detail h2 { font-size: 20px; line-height: 1.5; margin: 0 0 20px; }
+.detail p { font-size: 14px; color: var(--ink-detail); line-height: 1.8; }
+.detail dl {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 14px 12px;
+  font-size: 13px;
+  border-top: 1px solid var(--border-divider);
+  padding-top: 20px;
+}
+.detail dt { color: var(--ink-meta); }
+.detail dd { margin: 0; }
+.note { font-size: 12px; color: var(--ink-meta); line-height: 1.8; margin: 24px 0; }
+button:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: -3px; }
+.nowrap { white-space: nowrap; }
+dialog {
+  border: 1px solid var(--border-sidebar);
+  border-radius: 12px;
+  max-width: calc(100% - 40px);
+  padding: 28px;
+}
+dialog::backdrop { background: var(--backdrop-scrim); }
+dialog p { max-width: 30em; line-height: 1.7; }
+dialog button { min-height: 44px; min-width: 44px; padding: 10px 16px; }
+@media (max-width: 1100px) {
+  .shell { grid-template-columns: 160px minmax(0, 1fr); }
+  aside { padding-inline: 14px; }
+  .main { padding: 28px 24px; }
+  .body { grid-template-columns: 1fr; }
+  .detail { padding: 20px; }
+  .detail dl { grid-template-columns: 64px 1fr 64px 1fr; }
+  .row { padding: 18px; }
+}
+@media (max-width: 600px) {
+  .shell { display: block; }
+  aside {
+    padding: 14px 16px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border-sidebar);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .brand { font-size: 18px; margin: 0; }
+  nav { display: flex; }
+  nav button { font-size: 13px; min-height: 44px; min-width: 44px; padding: 10px 12px; }
+  .main { padding: 24px 16px; }
+  header { gap: 12px; align-items: start; margin-bottom: 24px; }
+  h1 { font-size: 25px; }
+  .new { font-size: 13px; min-height: 44px; min-width: 44px; padding: 10px 14px; }
+  .row { grid-template-columns: 16px minmax(0, 1fr); gap: 10px; padding: 16px; }
+  .status { grid-column: 2; justify-self: start; }
+  .title { font-size: 14px; }
+  .detail dl { grid-template-columns: 64px 1fr; }
+  .body { gap: 20px; }
+  .study { font-size: 12px; padding: 10px 12px; }
+}
+</style>
+</head>
+<body>
+<div class="study">原创结构练习 · 学习分组密度与列表层级 · 内容为演示</div>
+<div class="shell">
+  <aside>
+    <p class="brand">循序</p>
+    <nav aria-label="演示视图">
+      <button aria-current="page" data-filter="all">全部任务</button>
+      <button data-filter="mine">我的任务</button>
+    </nav>
+  </aside>
+  <main class="main">
+    <header>
+      <div>
+        <p class="eyebrow">产品团队 / 本周工作</p>
+        <h1>把注意力留给进展。</h1>
+        <p>清楚的分组，<span class="nowrap">键盘优先</span>的操作。</p>
+      </div>
+      <button class="new" id="new">查看说明</button>
+    </header>
+    <div class="body">
+      <section class="list" aria-label="演示任务">
+        <div class="listhead"><strong>进行中的任务</strong><span class="count" id="count">4 项</span></div>
+        <button class="row" aria-pressed="true" data-owner="陈夏"><span class="dot"></span><span><strong class="title">优化搜索结果的分组逻辑</strong><span class="meta">搜索体验 · 陈夏</span></span><span class="status">进行中</span></button>
+        <button class="row" aria-pressed="false" data-owner="林舟"><span class="dot"></span><span><strong class="title">整理移动端导航的交互细节</strong><span class="meta">设计系统 · 林舟</span></span><span class="status">待评审</span></button>
+        <button class="row" aria-pressed="false" data-owner="陈夏"><span class="dot"></span><span><strong class="title">补充空结果的引导与操作入口</strong><span class="meta">搜索体验 · 陈夏</span></span><span class="status">进行中</span></button>
+        <button class="row" aria-pressed="false" data-owner="周远"><span class="dot"></span><span><strong class="title">检查中文与数字的混排对齐</strong><span class="meta">界面工艺 · 周远</span></span><span class="status">待处理</span></button>
+      </section>
+      <section class="detail" aria-live="polite">
+        <p class="label">当前任务</p>
+        <h2 id="task">优化搜索结果的分组逻辑</h2>
+        <p>列表与详情保持同一个选中对象。点击任意任务，右侧内容同步更新。</p>
+        <dl><dt>负责人</dt><dd id="owner">陈夏</dd><dt>状态</dt><dd id="status">进行中</dd></dl>
+      </section>
+    </div>
+    <p class="note">学习：行列对齐、状态分层、选中连续性。窄屏将详情移到列表下方，保留完整操作。</p>
+  </main>
+</div>
+<dialog id="info">
+  <h2>这是一个结构示例</h2>
+  <p>列表支持选择任务与筛选“我的任务”。实际项目应使用自己的业务数据和任务操作。</p>
+  <form method="dialog"><button>关闭说明</button></form>
+</dialog>
+<script>
+const rows=[...document.querySelectorAll('.row')];function select(r){rows.forEach(x=>x.setAttribute('aria-pressed',String(x===r)));document.querySelector('#task').textContent=r.querySelector('.title').textContent;document.querySelector('#owner').textContent=r.dataset.owner;document.querySelector('#status').textContent=r.querySelector('.status').textContent}rows.forEach(r=>r.onclick=()=>select(r));document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','page');rows.forEach(r=>r.hidden=b.dataset.filter==='mine'&&r.dataset.owner!=='陈夏');rows.forEach(r=>r.style.display=r.hidden?'none':'');const visible=rows.filter(r=>!r.hidden);document.querySelector('#count').textContent=visible.length+' 项';if(!visible.some(r=>r.getAttribute('aria-pressed')==='true'))select(visible[0])});document.querySelector('#new').onclick=()=>document.querySelector('#info').showModal();
+</script>
+</body>
+</html>

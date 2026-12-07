@@ -1,0 +1,352 @@
+{
+  "cacheDir": "C:\\Users\\15205\\.cache\\uiverse-galaxy",
+  "commitSha": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "license": {
+    "file": "LICENSE",
+    "isMit": true,
+    "type": "MIT",
+    "snippet": "MIT License\r \r Copyright (c) 2023 Uiverse.io\r \r Permission is hereby granted, free of charge, to any person obtaining a copy"
+  },
+  "totalComponents": 3802,
+  "categoryCounts": {
+    "Buttons": 1231,
+    "Cards": 726,
+    "Checkboxes": 171,
+    "Forms": 180,
+    "Inputs": 226,
+    "loaders": 718,
+    "Notifications": 23,
+    "Patterns": 103,
+    "Radio-buttons": 102,
+    "Toggle-switches": 260,
+    "Tooltips": 62
+  },
+  "metrics": {
+    "semanticTagRate": "60.63%",
+    "semanticTagCount": 2305,
+    "focusVisibleRate": "1.03%",
+    "focusVisibleCount": 39,
+    "reducedMotionRate": "0.18%",
+    "reducedMotionCount": 7,
+    "medianHardcodedColors": 5
+  },
+  "samples": [
+    {
+      "file": "Buttons/0x-Sarthak_hungry-penguin-30.html",
+      "category": "Buttons",
+      "authorFromFilename": "0x-Sarthak",
+      "slug": "hungry-penguin-30",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "cta"
+      ],
+      "bytes": 1367
+    },
+    {
+      "file": "Cards/05akalan57_thin-sloth-31.html",
+      "category": "Cards",
+      "authorFromFilename": "05akalan57",
+      "slug": "thin-sloth-31",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "tailwind",
+      "rootClasses": [
+        "relative",
+        "drop-shadow-xl",
+        "w-48",
+        "h-64",
+        "overflow-hidden",
+        "rounded-xl"
+      ],
+      "bytes": 416
+    },
+    {
+      "file": "Checkboxes/010binary_empty-falcon-21.html",
+      "category": "Checkboxes",
+      "authorFromFilename": "010binary",
+      "slug": "empty-falcon-21",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "radio-input"
+      ],
+      "bytes": 4524
+    },
+    {
+      "file": "Forms/3bdel3ziz-T_helpless-wasp-32.html",
+      "category": "Forms",
+      "authorFromFilename": "3bdel3ziz-T",
+      "slug": "helpless-wasp-32",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "add-card",
+        "page",
+        "form",
+        "label",
+        "title",
+        "input-field"
+      ],
+      "bytes": 3534
+    },
+    {
+      "file": "Inputs/0xnihilism_calm-baboon-55.html",
+      "category": "Inputs",
+      "authorFromFilename": "0xnihilism",
+      "slug": "calm-baboon-55",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "brutalist-container",
+        "brutalist-input",
+        "smooth-type",
+        "brutalist-label"
+      ],
+      "bytes": 3602
+    },
+    {
+      "file": "loaders/0xnihilism_brown-puma-30.html",
+      "category": "loaders",
+      "authorFromFilename": "0xnihilism",
+      "slug": "brown-puma-30",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "orwellian-container",
+        "orwellian-loader",
+        "eye",
+        "pupil",
+        "eyelid",
+        "spotlight"
+      ],
+      "bytes": 8243
+    },
+    {
+      "file": "Notifications/ActiveIceDigital_fuzzy-fly-47.html",
+      "category": "Notifications",
+      "authorFromFilename": "ActiveIceDigital",
+      "slug": "fuzzy-fly-47",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "notification",
+        "one"
+      ],
+      "bytes": 1278
+    },
+    {
+      "file": "Patterns/16alves02_curly-robin-90.html",
+      "category": "Patterns",
+      "authorFromFilename": "16alves02",
+      "slug": "curly-robin-90",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "container"
+      ],
+      "bytes": 366
+    },
+    {
+      "file": "Radio-buttons/3bdel3ziz-T_curly-duck-62.html",
+      "category": "Radio-buttons",
+      "authorFromFilename": "3bdel3ziz-T",
+      "slug": "curly-duck-62",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "tailwind",
+      "rootClasses": [
+        "flex",
+        "flex-col",
+        "justify-center",
+        "items-center",
+        "relative",
+        "transition-all"
+      ],
+      "bytes": 6916
+    },
+    {
+      "file": "Toggle-switches/3bdel3ziz-T_honest-deer-30.html",
+      "category": "Toggle-switches",
+      "authorFromFilename": "3bdel3ziz-T",
+      "slug": "honest-deer-30",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "switch",
+        "circle",
+        "moon",
+        "svg",
+        "sun",
+        "dot"
+      ],
+      "bytes": 3785
+    },
+    {
+      "file": "Tooltips/Cksunandh_afraid-snail-51.html",
+      "category": "Tooltips",
+      "authorFromFilename": "Cksunandh",
+      "slug": "afraid-snail-51",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "tooltip-container",
+        "tooltip",
+        "text"
+      ],
+      "bytes": 1066
+    },
+    {
+      "file": "Buttons/0x3ther_afraid-eagle-38.html",
+      "category": "Buttons",
+      "authorFromFilename": "0x3ther",
+      "slug": "afraid-eagle-38",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "tailwind",
+      "rootClasses": [
+        "flex",
+        "items-center",
+        "justify-center",
+        "h-full",
+        "text-white",
+        "bg-gradient-to-r"
+      ],
+      "bytes": 1679
+    },
+    {
+      "file": "Buttons/0x3ther_heavy-dragon-56.html",
+      "category": "Buttons",
+      "authorFromFilename": "0x3ther",
+      "slug": "heavy-dragon-56",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "tailwind",
+      "rootClasses": [
+        "flex",
+        "items-center",
+        "gap-2",
+        "relative",
+        "inline-flex",
+        "justify-center"
+      ],
+      "bytes": 4994
+    },
+    {
+      "file": "Buttons/0xnihilism_fast-cat-82.html",
+      "category": "Buttons",
+      "authorFromFilename": "0xnihilism",
+      "slug": "fast-cat-82",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "brutalist-button",
+        "ms-logo",
+        "ms-logo-square",
+        "button-text"
+      ],
+      "bytes": 3127
+    },
+    {
+      "file": "Buttons/0xnihilism_helpless-rattlesnake-54.html",
+      "category": "Buttons",
+      "authorFromFilename": "0xnihilism",
+      "slug": "helpless-rattlesnake-54",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "brutalist-button",
+        "content-wrapper",
+        "claude-logo",
+        "starburst",
+        "button-text"
+      ],
+      "bytes": 4572
+    },
+    {
+      "file": "Buttons/0xnihilism_pretty-fireant-33.html",
+      "category": "Buttons",
+      "authorFromFilename": "0xnihilism",
+      "slug": "pretty-fireant-33",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "button-container",
+        "brutalist-button",
+        "openai",
+        "button-1",
+        "openai-logo",
+        "openai-icon"
+      ],
+      "bytes": 5706
+    },
+    {
+      "file": "Buttons/0xnihilism_quiet-dog-6.html",
+      "category": "Buttons",
+      "authorFromFilename": "0xnihilism",
+      "slug": "quiet-dog-6",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "button-container",
+        "brutalist-button",
+        "openai",
+        "openai-logo",
+        "openai-icon",
+        "button-text"
+      ],
+      "bytes": 5537
+    },
+    {
+      "file": "Buttons/1osm_black-chicken-65.html",
+      "category": "Buttons",
+      "authorFromFilename": "1osm",
+      "slug": "black-chicken-65",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "Btn"
+      ],
+      "bytes": 466
+    },
+    {
+      "file": "Buttons/1osm_rude-panda-79.html",
+      "category": "Buttons",
+      "authorFromFilename": "1osm",
+      "slug": "rude-panda-79",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [
+        "Click",
+        "OnHover"
+      ],
+      "bytes": 1811
+    },
+    {
+      "file": "Buttons/212004ALJI_fat-eagle-24.html",
+      "category": "Buttons",
+      "authorFromFilename": "212004ALJI",
+      "slug": "fat-eagle-24",
+      "hasHeaderComment": true,
+      "hasTagsMeta": true,
+      "stack": "css",
+      "rootClasses": [],
+      "bytes": 2109
+    }
+  ]
+}

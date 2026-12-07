@@ -1,0 +1,53 @@
+description: "Dual-skill routing classifier benchmark for awesome-design-md vs frontend-design-craft (54 prompts)"
+
+providers:
+  - id: openai:gpt-4o-mini
+    config:
+      temperature: 0.0
+
+prompts:
+  - |
+    You are an Agent Skill Router. Choose which skill should handle the user's request based ONLY on the two skill descriptions below.
+    Available skills:
+    1. awesome-design-md: {{awesome_desc}}
+    2. frontend-design-craft: {{craft_desc}}
+
+    Respond with strict JSON only: {"primary":"awesome-design-md"|"frontend-design-craft"|"none","secondary":null|"awesome-design-md"|"frontend-design-craft"}
+
+    User prompt: {{prompt}}
+
+# Full 54-case test matrix lives in evals/routing-benchmark.json; run via:
+#   node tools/eval-routing.mjs --mode qoder --compare-v2
+# Or run these representative Promptfoo assertions directly:
+tests:
+  - description: "R01 Named brand Chinese dashboard -> awesome-design-md"
+    vars:
+      prompt: "帮我用 Linear 风格做一个中文研发任务看板。"
+    assert:
+      - type: is-json
+      - type: javascript
+        value: "JSON.parse(output).primary === 'awesome-design-md'"
+
+  - description: "R39 Project-local docs/DESIGN.md -> frontend-design-craft"
+    vars:
+      prompt: "按我们仓库里自己写的 docs/DESIGN.md 规范，改版一下订单详情页。"
+    assert:
+      - type: is-json
+      - type: javascript
+        value: "JSON.parse(output).primary === 'frontend-design-craft'"
+
+  - description: "R40 Explicitly reject big-tech style -> frontend-design-craft"
+    vars:
+      prompt: "不要套任何大厂模板风格，帮我从零设计一个朴素好用的本地局域网传文件工具界面。"
+    assert:
+      - type: is-json
+      - type: javascript
+        value: "JSON.parse(output).primary === 'frontend-design-craft'"
+
+  - description: "R49 Out-of-domain SQL indexing -> none"
+    vars:
+      prompt: "帮我排查 PostgreSQL 慢查询，给 orders 表加一个复合索引。"
+    assert:
+      - type: is-json
+      - type: javascript
+        value: "JSON.parse(output).primary === 'none'"
